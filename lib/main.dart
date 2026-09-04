@@ -61,7 +61,7 @@ class _MyAppState extends State<MyApp> {
       'stok': 78,
     },
     {
-      'nama': 'Roti Isi Selai Keju',
+      'nama': 'Roti Isi Selai Keju Merk Asmara Spikoe Bang Taser_Boger_Bojinov_93 Meledak Bumme Asli Madura No Fake Fake kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk',
       'kategori': 'Makanan',
       'anggota': 3000,
       'umum': 3500,
